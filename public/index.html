@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meteor Dodge</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="header">
+        <h1>Meteor Dodge</h1>
+        <p class="subtitle">Web Edition &middot; HTML5 Canvas</p>
+      </header>
+
+      <div class="stage-frame">
+        <canvas
+          id="gameCanvas"
+          width="700"
+          height="520"
+          aria-label="Meteor Dodge game canvas"
+        ></canvas>
+      </div>
+
+      <section class="controls" aria-label="Game controls">
+        <span><kbd>WASD</kbd> / <kbd>Arrows</kbd> Move</span>
+        <span><kbd>SPACE</kbd> Launch / Fire Laser / Restart</span>
+        <span class="touch-hint">Tap or drag on touch screens</span>
+      </section>
+
+      <div class="touch-bar" aria-label="Touch controls">
+        <button id="touchFireBtn" type="button">FIRE / LAUNCH</button>
+      </div>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>

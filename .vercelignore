@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.py
+game/
+requirements.txt
+Before.mp4
+After.mp4
+README.md

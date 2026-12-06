@@ -1,0 +1,128 @@
+:root {
+  color-scheme: dark;
+  --bg: #04030c;
+  --panel: #0d0a1f;
+  --border: rgba(110, 140, 255, 0.25);
+  --text: #dce2f8;
+  --muted: #8b93b8;
+  --accent: #50ffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px 16px;
+  background: radial-gradient(circle at top, #120d2e 0%, var(--bg) 65%);
+  color: var(--text);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+}
+
+.shell {
+  width: 100%;
+  max-width: 740px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.header {
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #e6ecff;
+}
+
+.subtitle {
+  margin: 4px 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.stage-frame {
+  width: 100%;
+  max-width: 700px;
+  padding: 6px;
+  border-radius: 12px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.65), 0 0 32px rgba(80, 160, 240, 0.12);
+}
+
+#gameCanvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 700 / 520;
+  border-radius: 8px;
+  background: rgb(8, 5, 20);
+  touch-action: none;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 20px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+kbd {
+  display: inline-block;
+  padding: 2px 6px;
+  border-radius: 4px;
+  border: 1px solid rgba(180, 195, 240, 0.25);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.8rem;
+}
+
+.touch-hint {
+  display: none;
+}
+
+.touch-bar {
+  display: none;
+}
+
+#touchFireBtn {
+  padding: 12px 24px;
+  border-radius: 999px;
+  border: 1px solid rgba(80, 255, 255, 0.5);
+  background: rgba(35, 230, 255, 0.14);
+  color: #b8ffff;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+}
+
+#touchFireBtn:active {
+  background: rgba(35, 230, 255, 0.28);
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .touch-hint {
+    display: inline;
+  }
+
+  .touch-bar {
+    display: flex;
+    justify-content: center;
+  }
+}
